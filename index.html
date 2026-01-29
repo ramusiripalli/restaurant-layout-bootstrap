@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Authentic Italian restaurant serving cheesy pizzas" />
+  <title>Ramu Siripalli</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+</head>
+
+<body>
+
+<header class="header">
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">Ramu Siripalli</a>
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navMenu"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">ABOUT US</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">MENU</a></li>
+          <li class="nav-item"><a class="nav-link" href="#blogs">BLOGS</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimony">TESTIMONY</a></li>
+          <li class="nav-item"><a class="nav-link" href="#find-us">FIND US</a></li>
+          <li class="nav-item"><a class="nav-link" href="#team">OUR TEAM</a></li>
+        </ul>
+
+         <div class="social-icons" aria-label="Social media links">
+          <a href="#" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="#" aria-label="Facebook">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="#" aria-label="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-content">
+    <h1>Craving for a cheesy pizza?</h1>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="about-section">
+  <h2 class="about-title">ABOUT US</h2>
+
+  <div class="about-content">
+    <div class="about-text">
+      <p>
+        Pizza making is an art we have perfected over time. At our restaurant,
+        every pizza begins with freshly prepared dough, kneaded by hand and
+        rested to achieve the perfect texture. We believe patience and precision
+        are just as important as ingredients.
+      </p>
+      <p>
+        Our process follows time-honored techniques, using high-quality flour,
+        natural yeast, and fresh toppings to create flavors that feel both
+        classic and comforting.
+      </p>
+    </div>
+
+    <div class="about-image">
+      <img src="images/AboutUs.avif" alt="Hand kneading pizza dough">
+    </div>
+  </div>
+</section>
+
+<section id="menu" class="menu-section">
+  <h2 class="menu-title">MENU</h2>
+
+  <p class="menu-description">
+    Explore the wide range of pizza baked in fresh dough and vegetables.
+    Our pizza will tempt all your excitement and senses. Made with a
+    delicate balance of everything cheesy and spicy, you will get to
+    savour the best pizza in town.
+  </p>
+
+  <div class="menu-grid">
+
+  <!-- Item 1 -->
+  <article class="menu-item">
+    <img src="images/pizza1.avif" alt="Vegetable pizza">
+    <div>
+      <h3>Vegetable pizza</h3>
+      <p>A wholesome vegetable pizza topped with fresh seasonal veggies, rich sauce, and perfectly melted cheese.</p>
+    </div>
+  </article>
+
+  <!-- Item 2 -->
+  <article class="menu-item">
+    <img src="images/pizza2.avif" alt="Cheese pizza">
+    <div>
+      <h3>Cheese pizza</h3>
+      <p>A classic cheese pizza loaded with creamy mozzarella, baked evenly for a rich and comforting taste.</p>
+    </div>
+  </article>
+
+  <!-- Item 3 -->
+  <article class="menu-item">
+    <img src="images/pizza3.avif" alt="Calzone pizza">
+    <div>
+      <h3>Calzone pizza</h3>
+      <p>A folded calzone pizza stuffed generously with cheese, vegetables, and herbs, baked golden and crispy.</p>
+    </div>
+  </article>
+
+  <!-- Item 4 -->
+  <article class="menu-item">
+    <img src="images/pizza4.avif" alt="Stuffed pizza">
+    <div>
+      <h3>Stuffed pizza</h3>
+      <p>A delicious stuffed pizza filled with flavorful ingredients, sealed inside soft dough and baked perfectly.</p>
+    </div>
+  </article>
+
+  <!-- Item 5 -->
+  <article class="menu-item">
+    <img src="images/pizza3.avif" alt="Salad">
+    <div>
+      <h3>Salad</h3>
+      <p>A fresh and colorful salad made with crisp vegetables, light dressing, and balanced natural flavors.</p>
+    </div>
+  </article>
+
+  <!-- Item 6 -->
+  <article class="menu-item">
+    <img src="images/pizza4.avif" alt="Milkshake">
+    <div>
+      <h3>Milkshake</h3>
+      <p>A smooth and creamy milkshake blended with rich flavors, served chilled for a refreshing finish.</p>
+    </div>
+  </article>
+
+</div>
+
+</section>
+
+
+<!-- ================= CAROUSEL ================= -->
+<section class="section dark">
+  <h2 class="section-title">Carousel</h2>
+
+  <div id="foodCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+
+      <div class="carousel-item active">
+        <img src="images/pizza1.avif" class="d-block w-100" alt="Pizza">
+      </div>
+
+      <div class="carousel-item">
+        <img src="images/pizza2.avif" class="d-block w-100" alt="Pizza">
+      </div>
+
+      <div class="carousel-item">
+        <img src="images/pizza3.avif" class="d-block w-100" alt="Pizza">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section id="gallery" class="gallery-section">
+  <h2 class="gallery-title">Gallery</h2>
+
+  <div class="gallery-layout">
+    <!-- Left big image -->
+    <div class="gallery-large">
+      <img src="images/pizza1.avif" alt="Pizza on wooden board">
+    </div>
+
+    <!-- Right grid images -->
+    <div class="gallery-small">
+      <img src="images/pizza2.avif" alt="Pizza">
+      <img src="images/pizza2.avif" alt="Calzone">
+      <img src="images/pizza3.avif" alt="Salad">
+      <img src="images/pizza1.avif" alt="Grilled pizza">
+      <img src="images/pizza3.avif" alt="Milkshake">
+    </div>
+  </div>
+</section>
+
+<!-- ================= FIND US ================= -->
+<section id="find-us" class="findus-section">
+  <h2 class="findus-title">FIND US</h2>
+
+  <div class="findus-content">
+    <!-- Left content -->
+    <div class="findus-info">
+      <p class="findus-text">
+       finding us
+      </p>
+
+      <div class="findus-details">
+        <div class="detail">
+          <i class="fa-solid fa-location-dot"></i>
+          <span>KPHB metro station, Hyderabad</span>
+        </div>
+
+        <div class="detail">
+          <i class="fa-solid fa-phone"></i>
+          <span>123-456-789<br>987-654-321</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right map -->
+    <div class="findus-map">
+     <iframe
+  src="https://www.google.com/maps?q=KPHB%20Metro%20Station%20Hyderabad&output=embed"
+  loading="lazy"
+  aria-label="Google map location of KPHB Metro Station, Hyderabad"
+></iframe>
+    </div>
+  </div>
+
+  <!-- Bottom email -->
+  <div class="findus-footer">
+    <i class="fa-solid fa-envelope"></i>
+    <span>ramusiripalli2425@mail.com</span>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <p>&copy; 2026 Pizza Restaurant</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
